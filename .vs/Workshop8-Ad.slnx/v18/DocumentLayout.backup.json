@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\.gitingore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:.gitingore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\itemcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\itemcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\foodmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\foodmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\itemcard.razor.css||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\itemcard.razor.css||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\calculator.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\calculator.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\pages\\calculator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\pages\\calculator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|c:\\users\\asmit\\source\\repos\\workshop8-ad\\components\\layout\\productlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCBD3214-DD3E-2330-E2AF-DA496634D86B}|Workshop8-Ad.csproj|solutionrelative:components\\layout\\productlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCard.razor",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\ProductCard.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\ProductCard.razor",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\ProductCard.razor",
+              "RelativeToolTip": "Components\\Pages\\ProductCard.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T06:06:04.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Products.razor",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Products.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Products.razor",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Products.razor",
+              "RelativeToolTip": "Components\\Pages\\Products.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T06:07:04.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitingore",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\.gitingore",
+              "RelativeDocumentMoniker": ".gitingore",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\.gitingore",
+              "RelativeToolTip": ".gitingore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-18T06:17:01.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ItemCard.razor",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\ItemCard.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\ItemCard.razor",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\ItemCard.razor",
+              "RelativeToolTip": "Components\\Pages\\ItemCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T06:03:44.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T05:58:37.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FoodMenu.razor",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\FoodMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\FoodMenu.razor",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\FoodMenu.razor",
+              "RelativeToolTip": "Components\\Pages\\FoodMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T06:03:14.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemCard.razor.css",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\ItemCard.razor.css",
+              "RelativeDocumentMoniker": "Components\\Pages\\ItemCard.razor.css",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\ItemCard.razor.css",
+              "RelativeToolTip": "Components\\Pages\\ItemCard.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-18T06:04:47.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Calculator.razor.cs",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Calculator.razor.cs",
+              "RelativeDocumentMoniker": "Components\\Pages\\Calculator.razor.cs",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Calculator.razor.cs",
+              "RelativeToolTip": "Components\\Pages\\Calculator.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:02:00.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Calculator.razor",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Calculator.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Calculator.razor",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Pages\\Calculator.razor",
+              "RelativeToolTip": "Components\\Pages\\Calculator.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T06:00:28.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductLayout.razor",
+              "DocumentMoniker": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Layout\\ProductLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\ProductLayout.razor",
+              "ToolTip": "C:\\Users\\asmit\\source\\repos\\Workshop8-Ad\\Components\\Layout\\ProductLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\ProductLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T05:59:39.927Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

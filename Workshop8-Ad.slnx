@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitingore" />
+  </Folder>
+  <Project Path="Workshop8-Ad.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
